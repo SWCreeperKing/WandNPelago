@@ -14,10 +14,8 @@ public static class SavePatch
     {
         var file = Path.GetFileName(___path);
         if (BasePath is "") BasePath = ___path;
-        if (OverridePath is not "" && file.StartsWith("savefile"))
-        {
-            ___path = $"{OverridePath}/{file}";
-            if (!Directory.Exists(___path)) Directory.CreateDirectory(OverridePath);
-        }
+        if (OverridePath is "" || !file.StartsWith("savefile")) return;
+        ___path = $"{OverridePath}/{file}";
+        if (!Directory.Exists(___path)) Directory.CreateDirectory(OverridePath);
     }
 }

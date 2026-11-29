@@ -8,8 +8,5 @@ namespace WandNPelago.Patches;
 public static class MenuPatches
 {
     [HarmonyPatch(typeof(SelectGameModePage), "Refresh"), HarmonyPrefix]
-    public static void Refresh(SelectGameModePage __instance)
-    {
-        __instance.SetMap((int) WandClient.ChosenMap);
-    }
+    public static void Refresh(SelectGameModePage __instance) => __instance.SetMap((int) WandClient.ChosenMap);
 }

@@ -36,6 +36,20 @@ Help support me, this and future projects on [Patreon](https://www.patreon.com/c
 
 ---
 
+### Multiplayer
+
+- Only host with mod
+  - unknown
+- Host doesn't have mod but a player does
+  - unknown
+- Multiple people with the mod
+  - they are all connected to same slot
+    - unknown
+  - they all have different slots
+    - unknown
+
+---
+
 # Tools:
 
 - Melon Loader (obv)

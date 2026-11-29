@@ -3,8 +3,6 @@ using CreepyUtil.Archipelago;
 using CreepyUtil.Archipelago.ApClient;
 using JetBrains.Annotations;
 using Newtonsoft.Json;
-using UnityEngine;
-using UnityEngine.SceneManagement;
 using WandNPelago.CopyPastas;
 using static WandNPelago.Archipelago.ItemHandler;
 using Object = UnityEngine.Object;
@@ -88,16 +86,6 @@ public static class WandClient
                     }
                 }
                 catch (Exception e) { Core.Log.Error(e); }
-
-                // var go = pc.gameObject;
-                // var active =
-                //     ItemsUnlocked.Contains($"Unlock {PotionTypeToName[pc.potionCategoryType]} Potions")
-                //     && ItemsUnlocked.Contains($"Unlock {PuzzleTypeToName[pc.sortingPuzzleType]} Puzzles");
-                //
-                // go.GetComponent<MeshRenderer>().enabled = active;
-                // go.GetComponent<PotionController>().enabled = active;
-                // go.GetComponent<CapsuleCollider>().enabled = active;
-                // foreach (var child in go.GetChildren()) child.SetActive(active);
             }
             UpdateItems = false;
         }
@@ -107,7 +95,10 @@ public static class WandClient
     public static string MapLocation(string id)
     {
         id = $"{Core.Scene}{id}";
-        try { return (ChosenMap switch { Map.Normal => NormalMapIds, _ => MegaMapIds })[id]; }
+        try
+        {
+            return (ChosenMap switch { Map.Normal => NormalMapIds, _ => MegaMapIds })[id];
+        }
         catch (Exception e)
         {
             Core.Log.Error($"Error with [{ChosenMap}]::[{id}]");
