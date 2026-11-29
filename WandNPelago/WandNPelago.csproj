@@ -1,0 +1,534 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>netstandard2.1</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <RootNamespace>WandNPelago</RootNamespace>
+        <LangVersion>default</LangVersion>
+        <IsPackable>false</IsPackable>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <FileVersion>1.0.0.0</FileVersion>
+        <NeutralLanguage>en-US</NeutralLanguage>
+        <AssemblyName>WandNPelago</AssemblyName>
+        <LangVersion>latest</LangVersion>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="Exists('..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.InputSystem.dll')">
+        <DefineConstants>$(DefineConstants);UnityInputSystem</DefineConstants>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Reference Include="0Harmony">
+            <HintPath>..\..\..\MelonLoader\net35\0Harmony.dll</HintPath>
+        </Reference>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Assembly-CSharp.dll</HintPath>
+        </Reference>
+        <Reference Include="Assembly-CSharp-firstpass">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
+        </Reference>
+        <Reference Include="Autodesk.Fbx">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Autodesk.Fbx.dll</HintPath>
+        </Reference>
+        <Reference Include="Autodesk.Fbx.BuildTestAssets">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Autodesk.Fbx.BuildTestAssets.dll</HintPath>
+        </Reference>
+        <Reference Include="BundledApClient">
+          <HintPath>Lib\BundledApClient.dll</HintPath>
+        </Reference>
+        <Reference Include="Coffee.SoftMaskForUGUI">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Coffee.SoftMaskForUGUI.dll</HintPath>
+        </Reference>
+        <Reference Include="Coffee.SoftMaskForUGUI.R">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Coffee.SoftMaskForUGUI.R.dll</HintPath>
+        </Reference>
+        <Reference Include="com.rlabrecque.steamworks.net">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\com.rlabrecque.steamworks.net.dll</HintPath>
+        </Reference>
+        <Reference Include="DissonanceVoip">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\DissonanceVoip.dll</HintPath>
+        </Reference>
+        <Reference Include="Febucci.Attributes.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Febucci.Attributes.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Febucci.TextAnimator.Demo.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Febucci.TextAnimator.Demo.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Febucci.TextAnimator.Demo.Sounds.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Febucci.TextAnimator.Demo.Sounds.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Febucci.TextAnimatorCore">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Febucci.TextAnimatorCore.dll</HintPath>
+        </Reference>
+        <Reference Include="Febucci.TextAnimatorForUnity.Input.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Febucci.TextAnimatorForUnity.Input.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Febucci.TextAnimatorForUnity.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Febucci.TextAnimatorForUnity.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Febucci.TextAnimatorForUnity.TMP.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Febucci.TextAnimatorForUnity.TMP.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Febucci.TextAnimatorForUnity.UITk.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Febucci.TextAnimatorForUnity.UITk.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="FMODUnity">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\FMODUnity.dll</HintPath>
+        </Reference>
+        <Reference Include="FMODUnityHaptics">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\FMODUnityHaptics.dll</HintPath>
+        </Reference>
+        <Reference Include="FMODUnityResonance">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\FMODUnityResonance.dll</HintPath>
+        </Reference>
+        <Reference Include="Lattice.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Lattice.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Lofelt.NiceVibrations">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Lofelt.NiceVibrations.dll</HintPath>
+        </Reference>
+        <Reference Include="Lofelt.NiceVibrations.Demo">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Lofelt.NiceVibrations.Demo.dll</HintPath>
+        </Reference>
+        <Reference Include="MagicaCloth2Example">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\MagicaCloth2Example.dll</HintPath>
+        </Reference>
+        <Reference Include="MagicaClothV2">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\MagicaClothV2.dll</HintPath>
+        </Reference>
+        <Reference Include="MelonLoader">
+            <HintPath>..\..\..\MelonLoader\net35\MelonLoader.dll</HintPath>
+        </Reference>
+        <Reference Include="Mono.Security">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Mono.Security.dll</HintPath>
+        </Reference>
+        <Reference Include="MoreMountains.Tools">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\MoreMountains.Tools.dll</HintPath>
+        </Reference>
+        <Reference Include="Photon3Unity3D">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Photon3Unity3D.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.AI.Navigation">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.AI.Navigation.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Burst">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Burst.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Burst.Unsafe">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Burst.Unsafe.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Collections">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Collections.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Collections.LowLevel.ILSupport">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Formats.Fbx.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Formats.Fbx.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.InternalAPIEngineBridge.004">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.InternalAPIEngineBridge.004.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Mathematics">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Mathematics.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.MemoryProfiler">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.MemoryProfiler.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Multiplayer.Center.Common">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Multiplayer.Center.Common.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.PathTracing.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.PathTracing.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.ProBuilder">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.ProBuilder.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.ProBuilder.Csg">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.ProBuilder.Csg.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.ProBuilder.KdTree">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.ProBuilder.KdTree.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.ProBuilder.Poly2Tri">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.ProBuilder.Poly2Tri.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.ProBuilder.Stl">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.ProBuilder.Stl.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Profiling.Core">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Profiling.Core.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipeline.Universal.ShaderLibrary">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.Core.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.Core.Runtime.Shared">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.Core.Runtime.Shared.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.GPUDriven.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.GPUDriven.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.Universal.2D.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.Universal.2D.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.Universal.Config.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.Universal.Config.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.RenderPipelines.Universal.Shaders">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.RenderPipelines.Universal.Shaders.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Scripting">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Scripting.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Analytics">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Analytics.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Analytics">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Analytics.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Components">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Components.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Configuration">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Configuration.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Device">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Device.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Environments">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Environments.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Environments.Internal">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Environments.Internal.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Internal">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Internal.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Networking">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Networking.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Registration">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Registration.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Scheduler">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Scheduler.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Telemetry">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Telemetry.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Services.Core.Threading">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Services.Core.Threading.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Splines">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Splines.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.SurfaceCache.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.SurfaceCache.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.TerrainTools">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.TerrainTools.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.TextMeshPro">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Timeline">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.Timeline.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.UnifiedRayTracing.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.UnifiedRayTracing.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.VisualEffectGraph.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.VisualEffectGraph.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.VisualScripting.Core">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.VisualScripting.Core.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.VisualScripting.DocCodeExamples">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.VisualScripting.DocCodeExamples.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.VisualScripting.Flow">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.VisualScripting.Flow.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.VisualScripting.State">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\Unity.VisualScripting.State.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AccessibilityModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.AccessibilityModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AdaptivePerformanceModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.AdaptivePerformanceModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AIModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.AIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AMDModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.AMDModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AndroidJNIModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.AndroidJNIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AnimationModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ARModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ARModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AssetBundleModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AudioModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ClothModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ClothModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ClusterInputModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ClusterInputModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ClusterRendererModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ClusterRendererModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ContentLoadModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ContentLoadModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.CrashReportingModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.CrashReportingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.DirectorModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.DirectorModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.DSPGraphModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.DSPGraphModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.GameCenterModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.GameCenterModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.GIModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.GIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.GraphicsStateCollectionSerializerModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.GraphicsStateCollectionSerializerModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.GridModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.GridModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.HierarchyCoreModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.HierarchyCoreModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.HierarchyModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.HierarchyModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.HotReloadModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.HotReloadModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.IdentifiersModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.IdentifiersModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ImageConversionModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.IMGUIModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.InputForUIModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.InputForUIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.InputLegacyModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.InputModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.InputModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.InsightsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.InsightsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.JSONSerializeModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.JSONSerializeModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.LocalizationModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.LocalizationModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.MarshallingModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.MarshallingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.MultiplayerModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.MultiplayerModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.NVIDIAModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.NVIDIAModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ParticleSystemModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.PerformanceReportingModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.PerformanceReportingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.Physics2DModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.Physics2DModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.PhysicsBackendPhysXModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.PhysicsBackendPhysXModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.PhysicsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.PropertiesModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.PropertiesModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.RenderAs2DModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.RenderAs2DModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ScreenCaptureModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ScreenCaptureModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ScriptingModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ScriptingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.ShaderVariantAnalyticsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.ShaderVariantAnalyticsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.SharedInternalsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.SharedInternalsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.SpriteMaskModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.SpriteMaskModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.SpriteShapeModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.SpriteShapeModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.StreamingModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.StreamingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.SubstanceModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.SubstanceModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.SubsystemsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.SubsystemsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TerrainModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.TerrainModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TerrainPhysicsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.TerrainPhysicsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TextCoreFontEngineModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TextCoreTextEngineModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TextRenderingModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TilemapModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.TilemapModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TLSModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.TLSModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UI">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UI.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UIElementsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UIElementsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UIModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UmbraModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UmbraModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityAnalyticsCommonModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityAnalyticsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityAnalyticsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityConnectModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityConnectModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityConsentModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityConsentModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityCurlModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityCurlModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityWebRequestModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.VectorGraphicsModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.VectorGraphicsModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.VehiclesModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.VehiclesModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.VFXModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.VFXModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.VideoModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.VideoModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.VirtualTexturingModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.VirtualTexturingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.VRModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.VRModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.WindModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.WindModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.XRModule">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\UnityEngine.XRModule.dll</HintPath>
+        </Reference>
+        <Reference Include="websocket-sharp">
+            <HintPath>..\..\..\Wand &amp; Order Tidy up the magic shop!_Data\Managed\websocket-sharp.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+
+    <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+        <Exec Command="COPY &quot;$(TargetPath)&quot; &quot;D:\Programs\steam\steamapps\common\WandAndOrder\Mods&quot;" />
+    </Target>
+</Project>
