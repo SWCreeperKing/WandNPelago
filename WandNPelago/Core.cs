@@ -68,6 +68,12 @@ public class Core : MelonMod
             GameObject.Find(
                 "MainMenu/MainMenuScripts/Canvas/SelectGameModeSingle/MainPanel/RightSidePanel/VerticalLayoutGroup (1)"
             ).SetActive(false);
+            GameObject.Find(
+                "MainMenu/MainMenuScripts/Canvas/SelectGameModeSingle/MainPanel/RightSidePanel/GameRulesTexts/SelectRules_Text (1)"
+            ).SetActive(false);
+            GameObject.Find(
+                "MainMenu/MainMenuScripts/Canvas/SelectGameModeSingle/MainPanel/RightSidePanel/GameRulesTexts/SelectRules_Text (4)"
+            ).SetActive(false);
         }
         if (sceneName is "MenuSceneTrial" or "ZONE_01_INTRO") return;
         ItemHandler.UpdateItems = true;
