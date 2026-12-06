@@ -7,7 +7,7 @@ using WandNPelago.CopyPastas;
 using WandNPelago.Patches;
 using ItemHandler = WandNPelago.Archipelago.ItemHandler;
 
-[assembly: MelonInfo(typeof(WandNPelago.Core), "WandNPelago", "0.1.0", "SW_CreeperKing", null)]
+[assembly: MelonInfo(typeof(WandNPelago.Core), "WandNPelago", "0.1.1", "SW_CreeperKing", null)]
 [assembly: MelonGame("OnSkullGames", "Wand _ Order Tidy up the magic shop!")]
 
 namespace WandNPelago;
